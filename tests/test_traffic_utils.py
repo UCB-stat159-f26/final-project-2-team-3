@@ -9,7 +9,7 @@ from pyproj import Transformer
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from src.yukai_utils import (  # noqa: E402
+from src.traffic_utils import (  # noqa: E402
     add_collision_coordinates,
     clean_collisions,
     clean_traffic_stops,
