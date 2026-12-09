@@ -38,6 +38,7 @@ def prepare_traffic_calls(
         .dt.tz_localize(None)
     )
     series = calls["Call_Type"].map(TRAFFIC_CALL_TYPES)
+    # City is BERKELEY even on some calls flagged with a non-Berkeley address.
     in_berkeley = calls["City"].eq("BERKELEY") & (
         calls["NonBerkeley_Address"].fillna("").str.strip().eq("")
     )
@@ -84,6 +85,7 @@ def summarize_hourly(events: pd.DataFrame) -> pd.DataFrame:
         .groupby(["series", "hour"], observed=True)
         .size()
     )
+    # Include hours with no recorded events so each series spans the full day.
     series_and_hour = pd.MultiIndex.from_product(
         [valid_events["series"].unique(), range(24)], names=["series", "hour"]
     )
@@ -105,6 +107,7 @@ def compare_peak_hours(hourly: pd.DataFrame) -> pd.DataFrame:
         raise ValueError("Hourly counts must include reported collisions.")
 
     grouped_counts = hourly.groupby("series", sort=False, observed=True)["count"]
+    # Compare every hour to its series maximum so ties are preserved.
     peak_rows = hourly.loc[hourly["count"].eq(grouped_counts.transform("max"))]
     peaks = peak_rows.groupby("series", sort=False, observed=True).agg(
         peak_hours=("hour", lambda hours: tuple(sorted(hours))),
@@ -116,6 +119,7 @@ def compare_peak_hours(hourly: pd.DataFrame) -> pd.DataFrame:
 
     def closest_peak_distance(hours: tuple[int, ...]) -> int:
         gaps = (abs(hour - collision) for hour in hours for collision in collision_peaks)
+        # Check the direct gap and the gap across midnight for each pair of peaks.
         return min(min(gap, 24 - gap) for gap in gaps)
 
     peaks["hours_from_collision_peak"] = peaks["peak_hours"].map(closest_peak_distance)

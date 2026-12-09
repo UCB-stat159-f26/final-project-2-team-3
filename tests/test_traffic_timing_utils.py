@@ -13,6 +13,7 @@ from src.traffic_timing_utils import (
 
 class TrafficTimingPreparationTests(unittest.TestCase):
     def test_calls_use_berkeley_date_and_exclude_unselected_records(self):
+        # UTC timestamps straddle local New Year's midnight at both period boundaries.
         traffic_stop = "CFS T - Traffic Stop"
         calls = pd.DataFrame(
             [
@@ -43,6 +44,7 @@ class TrafficTimingPreparationTests(unittest.TestCase):
         )
 
     def test_collisions_use_local_date_and_time(self):
+        # Leave DateTime blank to ensure the local Date and Time fields drive selection.
         collisions = pd.DataFrame({
             "Date": ["2020-12-31", "2021-12-31", "2021-01-01", "2021-01-02"],
             "Time": ["23:59:00", "23:59:00", "00:00:00", None],
@@ -60,6 +62,7 @@ class TrafficTimingPreparationTests(unittest.TestCase):
 
 class HourlyComparisonTests(unittest.TestCase):
     def test_hourly_counts_include_zeros_and_normalize_by_series(self):
+        # Different category totals expose accidental use of a shared denominator.
         events = pd.DataFrame({
             "local_time": pd.to_datetime([
                 "2021-01-01 06:15:00", "2021-01-02 06:00:00",
@@ -82,6 +85,7 @@ class HourlyComparisonTests(unittest.TestCase):
         self.assertAlmostEqual(stops["share"].sum(), 1)
 
     def test_peak_comparison_keeps_ties_and_uses_shortest_distance(self):
+        # A stop peak at 23:00 is one hour from the collision peak at midnight.
         events = pd.DataFrame({
             "local_time": pd.to_datetime([
                 "2021-01-01 00:15:00", "2021-01-01 12:15:00",
@@ -105,6 +109,7 @@ class HourlyComparisonTests(unittest.TestCase):
         self.assertEqual(peaks.at["Traffic hazards", "hours_from_collision_peak"], 0)
 
     def test_empty_input_has_no_hourly_rows_or_collision_peak(self):
+        # Preserve the summary schema, but require a collision baseline to compare peaks.
         events = pd.DataFrame({
             "local_time": pd.to_datetime([]),
             "series": pd.Series(dtype=str),
