@@ -43,6 +43,7 @@ def link_calls_to_cases(
         "call_type": call_type.loc[eligible],
         "call_year": call_year.loc[eligible].astype(int),
     })
+    # A duplicated call ID can have conflicting types, so fail before counting it.
     if linked["incident_number"].duplicated().any():
         raise ValueError("Eligible calls must have unique incident numbers.")
 

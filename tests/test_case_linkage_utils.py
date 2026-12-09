@@ -1,3 +1,5 @@
+"""Test call-to-case matching and the denominators used in the summaries."""
+
 import unittest
 
 import pandas as pd
@@ -12,6 +14,8 @@ class CaseLinkageTests(unittest.TestCase):
             "CreateDatetime": ["2021/05/01 12:00:00+00"] * 3,
             "Call_Type": ["Theft", "Traffic hazard", "Disturbance"],
         })
+        # Two statute rows share an ID, and the same numeric suffix in a
+        # different year must not match. The case occurrence year is irrelevant.
         cases = pd.DataFrame({
             "Case_Number": [
                 "2021-00000001", "2021-00000001", "2020-00000002",
@@ -30,6 +34,7 @@ class CaseLinkageTests(unittest.TestCase):
         self.assertEqual(linked["has_matching_case"].tolist(), [True, False, True])
 
     def test_filters_by_local_year_and_requires_usable_call_fields(self):
+        # UTC timestamps straddle local midnight at both study-year boundaries.
         calls = pd.DataFrame(
             [
                 ("outside-before", "2021/01/01 07:59:00+00", "Theft"),
@@ -72,6 +77,7 @@ class CaseLinkageSummaryTests(unittest.TestCase):
         })
 
     def test_pooled_share_uses_all_eligible_calls_and_keeps_zero_matches(self):
+        # Unequal yearly volumes distinguish a pooled share from a mean of yearly shares.
         summary = summarize_case_linkage(self.linked_calls).set_index("call_type")
 
         self.assertEqual(summary.at["Theft", "total_calls"], 4)
