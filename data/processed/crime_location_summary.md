@@ -1,0 +1,3 @@
+## Question 1: Distribution by ZIP code
+
+ZIP code 94704 had the most recorded cases, with 29,420 cases (27.4% of cases with a ZIP code). The three leading ZIP codes, 94704, 94710, 94703, accounted for 63.7% of cases. This shows that cases are not evenly distributed across the recorded ZIP codes. This does not mean the areas with more cases are necessarily more dangerous. ZIP codes differ in size, population, business activity and reporting patterns. Some incident categories are not necessarily crimes.
