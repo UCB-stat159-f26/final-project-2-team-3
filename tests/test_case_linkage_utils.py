@@ -57,6 +57,7 @@ class CaseLinkageTests(unittest.TestCase):
         self.assertEqual(linked["has_matching_case"].tolist(), [True, False])
 
     def test_rejects_duplicate_eligible_call_ids(self):
+        # Trailing whitespace must not hide a duplicate with a conflicting call type.
         calls = pd.DataFrame({
             "Incident_Number": ["2021-00000001", "2021-00000001 "],
             "CreateDatetime": ["2021/05/01 12:00:00+00"] * 2,
@@ -70,6 +71,7 @@ class CaseLinkageTests(unittest.TestCase):
 
 class CaseLinkageSummaryTests(unittest.TestCase):
     def setUp(self):
+        # Only theft spans both years, so the fixture also covers a missing type-year pair.
         self.linked_calls = pd.DataFrame({
             "call_type": ["Theft"] * 4 + ["Traffic hazard"],
             "call_year": [2021, 2021, 2021, 2022, 2022],
@@ -95,9 +97,11 @@ class CaseLinkageSummaryTests(unittest.TestCase):
         self.assertEqual(summary.at[(2021, "Theft"), "matched_calls"], 1)
         self.assertAlmostEqual(summary.at[(2021, "Theft"), "match_share"], 1 / 3)
         self.assertEqual(summary.at[(2022, "Theft"), "match_share"], 1)
+        # A year without calls of this type has no denominator for a case match share.
         self.assertNotIn((2021, "Traffic hazard"), summary.index)
 
     def test_empty_input_retains_summary_columns(self):
+        # An empty study period should still produce the usual CSV headers.
         summary = summarize_case_linkage(self.linked_calls.iloc[:0], by_year=True)
 
         self.assertTrue(summary.empty)
