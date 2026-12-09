@@ -1,0 +1,41 @@
+Incident_Type,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday
+2nd Response,1,2,5,8,72,144,47
+Alcohol Related Offense,145,154,156,172,260,314,251
+Arson,72,62,75,66,83,80,74
+Assault/Battery Felony,246,254,232,257,253,267,279
+Assault/Battery Misdemeanor,736,728,736,701,790,690,646
+Brandishing a weapon,102,97,105,115,125,114,110
+Burglary Auto,2333,2164,2245,2168,2144,1918,1740
+Burglary Commercial,485,483,521,478,516,507,463
+Burglary Residential,780,774,844,839,895,769,649
+Child Abuse,71,63,71,68,59,46,47
+City Incident Documentation,2,3,4,2,6,0,2
+Death Investigation,1,0,1,1,0,1,1
+Disturbance,1242,1317,1289,1238,1196,1030,1059
+Disturbance - Noise,5,5,1,9,4,7,4
+Domestic violence,392,345,337,338,402,427,512
+Driving under the influence,0,0,0,0,0,0,1
+Fraud/Forgery,519,463,469,557,463,268,225
+Gun/Weapon,77,94,102,106,133,116,110
+Homicide,3,2,3,2,4,7,3
+Identity Theft,496,452,463,441,477,311,279
+Kidnapping,5,9,4,5,2,7,5
+Missing Adult,1,0,0,0,1,0,1
+Missing Junvenile,10,9,4,8,7,9,5
+Municipal Code Offense,10,10,5,11,4,5,11
+Narcotics Violation,434,506,524,422,531,494,450
+Outside Agency Report,26,23,32,17,23,21,14
+"Prostitution, gambling, etc.",3,4,4,14,1,8,1
+Robbery,478,434,436,487,454,437,380
+Runaway Juvenile (601 W&I),14,7,11,9,18,9,5
+Sexual Assault Felony,86,100,87,90,122,145,120
+Sexual Assault Juvenile,43,47,40,39,50,28,22
+Sexual Assault Misdemeanor,60,70,66,60,69,76,58
+Theft Felony (over $950),989,1060,1014,997,1096,905,788
+Theft Misdemeanor (Under $950),2563,2603,2624,2435,2841,2481,2038
+Theft from Auto,683,673,672,685,719,599,560
+Theft from Person,54,57,73,65,73,64,45
+Vandalism,973,912,888,977,1055,988,865
+Vehicle Code Violation,261,232,229,283,427,465,398
+Vehicle Recovered,61,49,40,60,46,74,59
+Vehicle Stolen,1202,1162,1183,1203,1346,1173,1085
