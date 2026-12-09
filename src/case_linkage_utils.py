@@ -1,4 +1,4 @@
-"""Link Berkeley police calls to records in the police case export."""
+"""Link Berkeley police calls to case records and summarize the matches."""
 
 import pandas as pd
 
@@ -50,3 +50,23 @@ def link_calls_to_cases(
     # one row per call, even if the same case number appears more than once.
     case_numbers = cases["Case_Number"].astype("string").str.strip().dropna().unique()
     return linked.assign(has_matching_case=linked["incident_number"].isin(case_numbers))
+
+
+def summarize_case_linkage(
+    linked_calls: pd.DataFrame, *, by_year: bool = False
+) -> pd.DataFrame:
+    """Return matching case counts and proportions by call type.
+
+    linked_calls is the one-row-per-call result of link_calls_to_cases.
+    by_year groups call types separately within each Berkeley-local call year
+    when True. The result contains call_type, total_calls, matched_calls, and
+    match_share (a proportion from 0 to 1), preceded by call_year when grouped
+    by year. Every observed call type is included, even with zero matches.
+    """
+    groups = ["call_year", "call_type"] if by_year else ["call_type"]
+    counts = linked_calls.groupby(groups, observed=True, as_index=False).agg(
+        total_calls=("has_matching_case", "size"),
+        matched_calls=("has_matching_case", "sum"),
+    )
+    # The denominator includes both matched and unmatched eligible calls.
+    return counts.assign(match_share=counts["matched_calls"] / counts["total_calls"])

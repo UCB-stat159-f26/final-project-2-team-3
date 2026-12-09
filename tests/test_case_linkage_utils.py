@@ -2,7 +2,7 @@ import unittest
 
 import pandas as pd
 
-from src.case_linkage_utils import link_calls_to_cases
+from src.case_linkage_utils import link_calls_to_cases, summarize_case_linkage
 
 
 class CaseLinkageTests(unittest.TestCase):
@@ -61,3 +61,41 @@ class CaseLinkageTests(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, "unique incident numbers"):
             link_calls_to_cases(calls, cases, 2021, 2021)
+
+
+class CaseLinkageSummaryTests(unittest.TestCase):
+    def setUp(self):
+        self.linked_calls = pd.DataFrame({
+            "call_type": ["Theft"] * 4 + ["Traffic hazard"],
+            "call_year": [2021, 2021, 2021, 2022, 2022],
+            "has_matching_case": [True, False, False, True, False],
+        })
+
+    def test_pooled_share_uses_all_eligible_calls_and_keeps_zero_matches(self):
+        summary = summarize_case_linkage(self.linked_calls).set_index("call_type")
+
+        self.assertEqual(summary.at["Theft", "total_calls"], 4)
+        self.assertEqual(summary.at["Theft", "matched_calls"], 2)
+        self.assertEqual(summary.at["Theft", "match_share"], 0.5)
+        self.assertEqual(summary.at["Traffic hazard", "total_calls"], 1)
+        self.assertEqual(summary.at["Traffic hazard", "matched_calls"], 0)
+        self.assertEqual(summary.at["Traffic hazard", "match_share"], 0)
+
+    def test_yearly_shares_use_counts_from_each_year(self):
+        summary = summarize_case_linkage(self.linked_calls, by_year=True)
+        summary = summary.set_index(["call_year", "call_type"])
+
+        self.assertEqual(summary.at[(2021, "Theft"), "total_calls"], 3)
+        self.assertEqual(summary.at[(2021, "Theft"), "matched_calls"], 1)
+        self.assertAlmostEqual(summary.at[(2021, "Theft"), "match_share"], 1 / 3)
+        self.assertEqual(summary.at[(2022, "Theft"), "match_share"], 1)
+        self.assertNotIn((2021, "Traffic hazard"), summary.index)
+
+    def test_empty_input_retains_summary_columns(self):
+        summary = summarize_case_linkage(self.linked_calls.iloc[:0], by_year=True)
+
+        self.assertTrue(summary.empty)
+        self.assertEqual(
+            summary.columns.tolist(),
+            ["call_year", "call_type", "total_calls", "matched_calls", "match_share"],
+        )
