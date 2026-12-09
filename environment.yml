@@ -1,13 +1,14 @@
-# Shared environment for STAT 159 Final Project 
+# Shared environment for STAT 159 Final Project
 name: stat159-final
+
 channels:
   - conda-forge
+
 dependencies:
   - python=3.11
   - pandas
   - numpy
   - matplotlib
-  - folium
   - pyproj
   - jupyterlab
   - nbconvert
