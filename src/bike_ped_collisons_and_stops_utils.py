@@ -1,26 +1,65 @@
 import requests
 import os
+import warnings
+import pandas as pd
 from dotenv import load_dotenv
 
 load_dotenv()
 geocoding_key = os.getenv('GEOCODING_KEY')
 
-def intersection_names_to_geo_coords(intersection_names):
+def create_intersection_coords_df(intersections):
 	"""
-	Extract latitude and longitude from intersection of street names.
+	Create a DataFrame with latitude and longitude for each intersection.
 	
 	Parameter:
-		intersection_names (str): street intersection names.
+		intersections (str): intersection of streets.
 	
 	Returns:
-		lat: Latitude of Intersection.
-		long: Longitude of Intersection.
+		common_intersections_coords_df: Dataframe with interesections, latitude and longitude.
+	"""
+	common_intersections_coords_df = pd.DataFrame(intersections)
+
+	lats_array = []
+	longs_array = []
+	unreturned_intersections = []
+	for intersection in intersections:
+	    try:
+	        lat, long = _intersection_names_to_geo_coords(intersection)
+	        lats_array.append(lat)
+	        longs_array.append(long)
+	    except TypeError:
+	        unreturned_intersections.append(intersection)
+	
+	## Remove unreturned intersections from the DataFrame
+	for unreturned_intersection in unreturned_intersections:
+	    contains_intersection = common_intersections_coords_df['Accident Location'] == unreturned_intersection
+	    common_intersections_coords_df = common_intersections_coords_df[~contains_intersection]
+	    
+	common_intersections_coords_df['Latitude'] = lats_array
+	common_intersections_coords_df['Longitude'] = longs_array
+	return common_intersections_coords_df
+
+def _intersection_names_to_geo_coords(intersection):
+	"""
+	Extract latitude and longitude from intersections.
+	
+	Parameter:
+		intersection (str): intersection of streets.
+	
+	Returns:
+		lat: Latitude of intersection.
+		long: Longitude of intersection.
 	"""
 	
 	# Call google geocoding API
-	url = f'https://maps.googleapis.com/maps/api/geocode/json?address={intersection_names}&key={geocoding_key}'
+	url = f'https://maps.googleapis.com/maps/api/geocode/json?address={intersection}&key={geocoding_key}'
 	response = requests.get(url)
 	response_json = response.json()
+	
+	# Handle case where no results are returned
+	if (response_json['status'] == 'ZERO_RESULTS'):
+		print(f'No results returned for intersection: {intersection}')
+		return None
 	
 	lat, long = _extract_lat_long_from_response(response)
 	return lat, long
@@ -46,4 +85,3 @@ def _extract_lat_long_from_response(response):
 	long = location['lng']
 	
 	return lat, long
-	

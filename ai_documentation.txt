@@ -172,3 +172,60 @@ City of Berkeley+1
 
 
 **My suggestion:** Start with these 17 areas, but eventually represent them as GeoJSON polygons rather than relying on rectangular coordinates. That will give you a much more reliable geographic segmentation.
+
+MODEL: CHATGPT-5.6 Luna
+
+PROMPT:
+How to import a function from a parent package in jupyter notebooks
+
+RESPONSE: 
+In Jupyter notebooks, importing a function from a parent package depends on your project structure and the notebook's working directory.
+
+### **1. Example project structure**
+
+```
+project/
+│
+├── src/
+│   ├── __init__.py
+│   ├── utils.py
+│   └── analysis/
+│       ├── __init__.py
+│       └── notebook.ipynb
+```
+
+Suppose `utils.py` contains:
+
+```
+def my_function():    print("Hello!")
+```
+
+### **2. Import from the parent package**
+
+From `notebook.ipynb`:
+
+```
+import sysfrom pathlib import Path# Add project root to Python's import pathproject_root = Path.cwd().parent.parentsys.path.insert(0, str(project_root))from src.utils import my_function
+```
+
+### **3. Alternative: Use relative imports**
+
+You might try:
+
+```
+from ..utils import my_function
+```
+
+However, this generally **doesn't work directly in Jupyter notebooks** because notebooks aren't automatically treated as modules within a Python package.
+
+### **4. Check your working directory**
+
+Run:
+
+```
+import osprint(os.getcwd())
+```
+
+This tells you where `Path.cwd()` starts.
+
+**Recommendation:** For notebooks, use `sys.path` with `pathlib` to add your project root, then use absolute imports. This is generally more reliable than relative imports.
