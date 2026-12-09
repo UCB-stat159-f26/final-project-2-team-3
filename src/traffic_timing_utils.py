@@ -1,4 +1,4 @@
-"""Prepare Berkeley traffic records for an hourly comparison."""
+"""Prepare and compare Berkeley traffic records by local hour."""
 
 import pandas as pd
 
@@ -68,3 +68,55 @@ def prepare_collisions(
         "local_time": local_time.loc[included],
         "series": COLLISION_SERIES,
     })
+
+
+def summarize_hourly(events: pd.DataFrame) -> pd.DataFrame:
+    """Return counts and within-series shares for all 24 local hours.
+
+    events contains local_time (Berkeley wall-clock datetime) and series
+    (call category or reported collisions). Rows with either value missing
+    are excluded. The result has series, hour (0–23), count, and share
+    (a proportion from 0 to 1). Each observed series includes zero-count hours.
+    """
+    valid_events = events.dropna(subset=["local_time", "series"])
+    counts = (
+        valid_events.assign(hour=valid_events["local_time"].dt.hour)
+        .groupby(["series", "hour"], observed=True)
+        .size()
+    )
+    series_and_hour = pd.MultiIndex.from_product(
+        [valid_events["series"].unique(), range(24)], names=["series", "hour"]
+    )
+    hourly = counts.reindex(series_and_hour, fill_value=0).rename("count").reset_index()
+    totals = hourly.groupby("series", observed=True)["count"].transform("sum")
+    return hourly.assign(share=hourly["count"] / totals)
+
+
+def compare_peak_hours(hourly: pd.DataFrame) -> pd.DataFrame:
+    """Compare the busiest local hours for each series with reported collisions.
+
+    hourly is the dataframe from summarize_hourly and must include reported
+    collisions. The result has one row per series with its total count,
+    all tied peak hours as a sorted tuple, the count and share at each peak,
+    and the shortest distance in hours to any collision peak. The distance
+    treats midnight as adjacent to 11 p.m.
+    """
+    if not hourly["series"].eq(COLLISION_SERIES).any():
+        raise ValueError("Hourly counts must include reported collisions.")
+
+    grouped_counts = hourly.groupby("series", sort=False, observed=True)["count"]
+    peak_rows = hourly.loc[hourly["count"].eq(grouped_counts.transform("max"))]
+    peaks = peak_rows.groupby("series", sort=False, observed=True).agg(
+        peak_hours=("hour", lambda hours: tuple(sorted(hours))),
+        peak_count=("count", "first"),
+        peak_share=("share", "first"),
+    )
+    peaks["total_count"] = grouped_counts.sum()
+    collision_peaks = peaks.at[COLLISION_SERIES, "peak_hours"]
+
+    def closest_peak_distance(hours: tuple[int, ...]) -> int:
+        gaps = (abs(hour - collision) for hour in hours for collision in collision_peaks)
+        return min(min(gap, 24 - gap) for gap in gaps)
+
+    peaks["hours_from_collision_peak"] = peaks["peak_hours"].map(closest_peak_distance)
+    return peaks.reset_index()
