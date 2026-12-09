@@ -17,4 +17,4 @@ environment.yml                 Shared project dependencies
 instructions.md                 Course project specification
 ```
 
-Keep the source CSVs in `data/raw/`. Save derived tables in `data/processed/` and figures in `outputs/figures/` so the main report can reuse them. Name new notebooks and outputs after the research question and give each test module a name that matches its source module, such as `src/yukai_force_utils.py` and `tests/test_yukai_force_utils.py`.
+Keep the source CSVs in `data/raw/`. Save derived tables in `data/processed/` and figures in `outputs/figures/` so the main report can reuse them. Name new notebooks and outputs after the research question and give each test module a name that matches its source module, such as `src/force_utils.py` and `tests/test_force_utils.py`.
