@@ -12,7 +12,7 @@ def create_intersection_coords_df(intersections):
 	Create a DataFrame with latitude and longitude for each intersection.
 	
 	Parameter:
-		intersections (str): intersection of streets.
+		intersections (list[str]): intersection of streets.
 	
 	Returns:
 		common_intersections_coords_df: Dataframe with interesections, latitude and longitude.
