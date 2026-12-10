@@ -9,6 +9,9 @@ project:
     - file: main_narrative.ipynb
       title: Main Narrative
 
+    - file: notebooks/eda.ipynb
+      title: Exploratory Data Analysis
+
     - title: Research Notebooks
       children:
         - file: notebooks/collisions_vs_traffic_stops.ipynb
