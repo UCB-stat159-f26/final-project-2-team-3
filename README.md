@@ -1,8 +1,10 @@
 # Berkeley Police Data Analysis
 
+**Team 3** · Oscar Cheng, Daniel Lin, Yukai Qiu, and Arthur Sanchez
+
 This STAT 159 team project uses public Berkeley Police Department (BPD) records to study how reported incidents and police activity vary by place, time, and call type. The six analyses compare collisions with traffic stops by area and with traffic-related calls by hour, examine how calls for service relate to use of force by street block, and summarize police cases by ZIP code, occurrence weekday, and their links to calls for service. The results describe patterns in recorded events.
 
-Read the [published MyST website](https://ucb-stat159-f26.github.io/final-project-2-team-3/) or open the [main report](main_narrative.md) in this repository.
+Read the [published MyST website](https://ucb-stat159-f26.github.io/final-project-2-team-3/) or open the [main report](main_narrative.ipynb) in this repository.
 
 ## Datasets
 
@@ -26,7 +28,7 @@ notebooks/                      Research notebooks
 src/                            Reusable Python functions imported by notebooks
 tests/                          Tests for the analysis functions
 outputs/figures/                Saved figures used in the report
-main_narrative.md               Main report and MyST landing page
+main_narrative.ipynb            Main report and MyST landing page
 myst.yml                        Website navigation and settings
 .github/workflows/deploy.yml    GitHub Pages deployment
 environment.yml                 Shared project dependencies

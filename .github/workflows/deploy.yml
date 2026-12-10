@@ -39,9 +39,6 @@ jobs:
       - name: Install MyST
         run: npm install -g mystmd
 
-      - name: Insert repository name into Binder link
-        run: sed -i "s|__GITHUB_REPOSITORY__|${GITHUB_REPOSITORY}|g" main_narrative.md
-
       - name: Build static website
         run: myst build --html
 

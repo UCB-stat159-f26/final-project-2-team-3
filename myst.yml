@@ -6,7 +6,7 @@ project:
   description: "STAT 159 Final Project — Team 3"
   toc:
     # The first entry is the main report/landing page.
-    - file: main_narrative.md
+    - file: main_narrative.ipynb
       title: Main Narrative
 
     - title: Research Notebooks
@@ -19,7 +19,7 @@ project:
         # Files explicitly listed above are not duplicated.
         - pattern: 'notebooks/*.ipynb'
 
-    - file: notebooks/team_contributions_reflections.ipynb
+    - file: team_contributions_reflections.ipynb
       title: Team Contributions and Reflections
 
     - file: README.md
