@@ -1,20 +1,48 @@
-# Project file structure
+# Berkeley Police Data Analysis
 
-Use this layout when adding or merging analysis files. Some directories will appear as team branches are merged.
+This STAT 159 team project uses public Berkeley Police Department (BPD) records to study how reported incidents and police activity vary by place, time, and call type. The six analyses compare collisions with traffic stops by area and with traffic-related calls by hour, examine how calls for service relate to use of force by street block, and summarize police cases by ZIP code, occurrence weekday, and their links to calls for service. The results describe patterns in recorded events.
+
+Read the [published MyST website](https://ucb-stat159-f26.github.io/final-project-2-team-3/) or open the [main report](main_narrative.md) in this repository.
+
+## Datasets
+
+The analyses use five CSVs from the Berkeley Police Transparency Hub. This repository stores the copies used for the analysis in `data/raw/`.
+
+| Dataset | Description | Links |
+| --- | --- | --- |
+| Calls for service | Logged incidents with call type, creation time, source, and disposition. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/cfs-stats) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/calls_for_service.csv) |
+| Traffic collisions | Reported collisions with local date and time, location, involved parties, and injury severity. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/traffic-safety) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/collisions.csv) |
+| Police stops | Stop records with location, time, reason, and recorded stop outcomes. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/stop-data) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/stops.csv) |
+| Use of force | Reported force records with incident identifiers, dates, locations, and force types. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/use-of-force) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/use_of_force.csv) |
+| Police cases | Case numbers, occurrence times, incident types, statutes, and ZIP codes. A case may have several statute rows. The file is named `arrests.csv` and has no arrest outcome field. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/crimes) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/arrests.csv) |
+
+## Repository structure
 
 ```text
 data/
   raw/                          Source CSVs
-  processed/                    Cleaned data and intermediate tables
-notebooks/                      Research question notebooks
+  processed/                    Intermediate tables and analysis summaries
+notebooks/                      Research notebooks
 src/                            Reusable Python functions imported by notebooks
-tests/                          Tests for functions in src/
-outputs/
-  figures/                      Saved plots and interactive maps
-team_contributions_reflections.ipynb
-                                Team contributions and individual reflections
+tests/                          Tests for the analysis functions
+outputs/figures/                Saved figures used in the report
+main_narrative.md               Main report and MyST landing page
+myst.yml                        Website navigation and settings
+.github/workflows/deploy.yml    GitHub Pages deployment
 environment.yml                 Shared project dependencies
 instructions.md                 Course project specification
+team_contributions_reflections.ipynb
+                                Team contributions and individual reflections
 ```
 
-Keep the source CSVs in `data/raw/`. Save derived tables in `data/processed/` and figures in `outputs/figures/` so the main report can reuse them. Name new notebooks and outputs after the research question and give each test module a name that matches its source module, such as `src/force_utils.py` and `tests/test_force_utils.py`.
+## Testing
+
+From the repository root, create and activate the shared Conda environment, then run the full test suite.
+
+```sh
+conda env create -f environment.yml
+conda activate stat159-final
+python -m pytest -q
+```
+
+If the environment already exists, run `conda env update -f environment.yml` to update it. To reproduce an analysis, start JupyterLab with `jupyter lab` from the repository root and run the corresponding notebook from top to bottom.
