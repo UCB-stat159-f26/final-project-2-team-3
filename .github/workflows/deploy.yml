@@ -47,6 +47,10 @@ jobs:
         with:
           path: ./_build/html
 
+      # Pages can take a minute to list the artifact after upload.
+      - name: Wait for Pages artifact visibility
+        run: sleep 60
+
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
