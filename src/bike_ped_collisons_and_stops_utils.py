@@ -100,6 +100,7 @@ def create_intersection_coords_df(intersections):
 	
 	Returns:
 		common_intersections_coords_df: Dataframe with interesections, latitude and longitude.
+		unreturned_intersections: List of intersections that were not returned.
 	"""
 	common_intersections_coords_df = pd.DataFrame(intersections)
 
@@ -121,7 +122,7 @@ def create_intersection_coords_df(intersections):
 	    
 	common_intersections_coords_df['Latitude'] = lats_array
 	common_intersections_coords_df['Longitude'] = longs_array
-	return common_intersections_coords_df
+	return common_intersections_coords_df, unreturned_intersections
 
 def _intersection_names_to_geo_coords(intersection):
 	"""
