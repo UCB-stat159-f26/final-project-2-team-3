@@ -10,6 +10,19 @@ from shapely.geometry import Point, shape
 load_dotenv()
 geocoding_key = os.getenv('GEOCODING_KEY')
 
+def calculate_percentages_area(df, area, objects_col_name):
+    area_df = df[df['Area'] == area]
+    total_collisions = len(area_df)
+
+    pedestrian_collisions_num = sum(area_df[objects_col_name].str.contains('Pedestrian'))
+    bicycle_collisions_num = sum(area_df[objects_col_name].str.contains('Bicycle'))
+
+    ped_collision_percent = (pedestrian_collisions_num / total_collisions) * 100
+    bike_collision_percent = (bicycle_collisions_num / total_collisions) * 100
+
+    return ped_collision_percent, bike_collision_percent
+
+
 def load_area_polygons(geojson_path):
     """
     Load Berkeley area polygons from a GeoJSON file.
