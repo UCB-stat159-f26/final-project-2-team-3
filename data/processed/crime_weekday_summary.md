@@ -1,4 +1,4 @@
-## Question 2: Incident types by occurrence weekday
+## Incident types by occurrence weekday
 
 There were 107,304 cases with valid dates and categories. Friday had the most cases (16,767), while Sunday had the fewest (13,412). The most common categories had different peak weekdays:
 
