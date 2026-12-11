@@ -30,9 +30,9 @@ def calculate_percentages_area(df, area, objects_col_name):
 	bicycle_collisions_num = sum(area_df[objects_col_name].str.contains('Bicycle'))
 
 	ped_collision_percent = (pedestrian_collisions_num / total_collisions) * 100
-    bike_collision_percent = (bicycle_collisions_num / total_collisions) * 100
-
-    return ped_collision_percent, bike_collision_percent
+	bike_collision_percent = (bicycle_collisions_num / total_collisions) * 100
+	
+	return ped_collision_percent, bike_collision_percent
 
 
 def load_area_polygons(geojson_path):
