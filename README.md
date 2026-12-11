@@ -18,23 +18,35 @@ The analyses use five CSVs from the Berkeley Police Transparency Hub. This repos
 | Use of force | Reported force records with incident identifiers, dates, locations, and force types. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/use-of-force) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/use_of_force.csv) |
 | Police cases | Case numbers, occurrence times, incident types, statutes, and ZIP codes. A case may have several statute rows. The file is named `arrests.csv` and has no arrest outcome field. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/crimes) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/arrests.csv) |
 
-## Repository structure
+
+## Repository Structure
 
 ```text
-data/
-  raw/                          Source CSVs
-  processed/                    Intermediate tables and analysis summaries
-notebooks/                      Research notebooks
-src/                            Reusable Python functions imported by notebooks
-tests/                          Tests for the analysis functions
-outputs/figures/                Saved figures used in the report
-main_narrative.ipynb            Main report and MyST landing page
-myst.yml                        Website navigation and settings
-.github/workflows/deploy.yml    GitHub Pages deployment
-environment.yml                 Shared project dependencies
-instructions.md                 Course project specification
-team_contributions_reflections.ipynb
-                                Team contributions and individual reflections
+final-project-2-team-3/
+│
+├── data/
+│   ├── raw/                         # Original BPD datasets
+│   └── processed/                   # Cleaned data and summary tables
+│
+├── notebooks/                       # Individual research analyses
+│
+├── src/                             # Reusable Python functions
+├── tests/                           # Unit tests for helper functions
+│
+├── outputs/
+│   └── figures/                     # Generated plots and visualizations
+│
+├── main_narrative.ipynb             # Main research report
+├── team_contributions_reflections.ipynb
+│                                     # Team contributions and reflections
+│
+├── myst.yml                         # MyST website configuration
+├── environment.yml                  # Conda environment and dependencies
+├── .github/
+│   └── workflows/
+│       └── deploy.yml               # GitHub Pages deployment workflow
+│
+└── instructions.md                  # Course project requirements
 ```
 
 ## Testing
