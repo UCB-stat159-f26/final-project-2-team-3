@@ -518,3 +518,10 @@ def test_lat_long_to_area():    lats = [37.8721035, 37.8721035, 37.8649007]    l
 **One important distinction:** Avoid hardcoding paths like `"data/processed/berkeley_areas.geojson"` because they depend on the directory from which you execute pytest.
 
 Using `Path(__file__)` makes your tests much more reliable across different execution environments.
+
+MODEL: CHATGPT-5.6 Luna
+
+PROMPT: how to plot in seaborn a bar plot with two bars for every x in whcih the dataframe has 3 columns two I want to be as y and one as x
+
+RESPONSE:
+how to plot in seaborn a bar plot with two bars for every x in whcih the dataframe has 3 columns two I want to be as y and one as x
