@@ -14,13 +14,12 @@ project:
 
     - title: Research Notebooks
       children:
-        - file: notebooks/collisions_vs_traffic_stops.ipynb
-          title: Traffic Collisions vs. Traffic Stops
-        - file: notebooks/police_activity_vs_use_of_force.ipynb
-          title: Police Activity vs. Use of Force
-        # ADD NOTEBOOKS HERE
-        # Files explicitly listed above are not duplicated.
-        - pattern: 'notebooks/*.ipynb'
+        - file: notebooks/combined/traffic_safety.ipynb
+          title: Traffic Safety
+        - file: notebooks/combined/calls_and_police_activity.ipynb
+          title: Calls for Service and Police Activity
+        - file: notebooks/combined/police_case_patterns.ipynb
+          title: Police Case Patterns
 
     - file: team_contributions_reflections.ipynb
       title: Team Contributions and Reflections
