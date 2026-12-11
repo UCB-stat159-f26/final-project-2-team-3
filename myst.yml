@@ -8,7 +8,7 @@ project:
     - file: README.md
       title: Project Overview
 
-    - file: main_narrative.ipynb
+    - file: main.ipynb
       title: Main Narrative
 
     - file: notebooks/eda.ipynb

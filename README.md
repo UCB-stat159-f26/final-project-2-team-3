@@ -6,7 +6,7 @@ This STAT 159 team project uses public Berkeley Police Department (BPD) records 
 
 ## Project Links
 
-- [Main report](main_narrative.ipynb) — Research questions, findings, and links to the analyses.
+- [Main report](main.ipynb) — Research questions, findings, and links to the analyses.
 - [Project website](https://ucb-stat159-f26.github.io/final-project-2-team-3/) — Browse the report, notebooks, and reproducibility instructions.
 
 ## Datasets
@@ -42,7 +42,7 @@ final-project-2-team-3/
 ├── outputs/
 │   └── figures/                     # Generated plots and visualizations
 │
-├── main_narrative.ipynb             # Main research report
+├── main.ipynb                       # Main research report
 ├── team_contributions_reflections.ipynb
 │                                     # Team contributions and reflections
 │
