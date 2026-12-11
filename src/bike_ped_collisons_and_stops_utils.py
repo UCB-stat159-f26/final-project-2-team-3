@@ -172,10 +172,10 @@ def _intersection_names_to_geo_coords(intersection):
 		print(f'No results returned for intersection: {intersection}')
 		return None
 	
-	lat, long = _extract_lat_long_from_response(response)
+	lat, long = _extract_lat_long_from_response(response_json)
 	return lat, long
 
-def _extract_lat_long_from_response(response):
+def _extract_lat_long_from_response(response_json):
 	"""
 	Helper functtion to extract latitude and longitude from geocode response.
 	
@@ -186,8 +186,6 @@ def _extract_lat_long_from_response(response):
 		float: Latitude of Intersection.
 		float: Longitude of Intersection.
 	"""
-	# Extract json
-	response_json = response.json()
 	
 	# Extract latitude and longitude from json response
 	results = response_json['results'][0]
