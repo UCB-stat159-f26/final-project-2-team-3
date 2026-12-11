@@ -177,7 +177,7 @@ def _intersection_names_to_geo_coords(intersection):
 
 def _extract_lat_long_from_response(response_json):
 	"""
-	Helper functtion to extract latitude and longitude from geocode response.
+	Helper function to extract latitude and longitude from geocode response.
 	
 	Parameter:
 		response (str): Geocode response from google geocoding API.
