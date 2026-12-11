@@ -1,6 +1,18 @@
+# Environment variables
 .env
 
+# Jupyter checkpoints
 .ipynb_checkpoints/
-src/.ipynb_checkpoints/
-src/__pycache__/
-tests/__pycache__/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+
+# Temporary files
+*.tmp
+
+# Generated site and executed notebooks
+/_build/
