@@ -16,3 +16,6 @@ dependencies:
   - ipython
   - pytest
   - quarto
+  - requests
+  - python-dotenv
+  - shapely
