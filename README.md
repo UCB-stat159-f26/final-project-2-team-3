@@ -28,7 +28,10 @@ final-project-2-team-3/
 │   ├── raw/                         # Original BPD datasets
 │   └── processed/                   # Cleaned data and summary tables
 │
-├── notebooks/                       # Individual research analyses
+├── notebooks/
+│   ├── eda.ipynb                    # Exploratory data analysis
+│   ├── original/                    # Individual research notebooks
+│   └── combined/                    # Topic notebooks published on the website
 │
 ├── src/                             # Reusable Python functions
 ├── tests/                           # Unit tests for helper functions
