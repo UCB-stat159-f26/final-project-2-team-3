@@ -11,13 +11,25 @@ load_dotenv()
 geocoding_key = os.getenv('GEOCODING_KEY')
 
 def calculate_percentages_area(df, area, objects_col_name):
-    area_df = df[df['Area'] == area]
-    total_collisions = len(area_df)
+	"""
+    Calculate percentages of pedestrian and bicycle collisions for a given area.
 
-    pedestrian_collisions_num = sum(area_df[objects_col_name].str.contains('Pedestrian'))
-    bicycle_collisions_num = sum(area_df[objects_col_name].str.contains('Bicycle'))
+    Parameters:
+        df (pd.DataFrame): DataFrame containing area names and collision types.
+        area (str): Area name.
+        objects_col_name (str): Column name containing collision types.
 
-    ped_collision_percent = (pedestrian_collisions_num / total_collisions) * 100
+    Returns:
+		float: Percentage of collisions involving pedestrians.
+		float: Percentage of collisions involving bicycles.
+    """
+	area_df = df[df['Area'] == area]
+	total_collisions = len(area_df)
+	
+	pedestrian_collisions_num = sum(area_df[objects_col_name].str.contains('Pedestrian'))
+	bicycle_collisions_num = sum(area_df[objects_col_name].str.contains('Bicycle'))
+
+	ped_collision_percent = (pedestrian_collisions_num / total_collisions) * 100
     bike_collision_percent = (bicycle_collisions_num / total_collisions) * 100
 
     return ped_collision_percent, bike_collision_percent
@@ -84,14 +96,14 @@ def map_all_intersections_to_coords(intersections, lat_mapping, long_mapping):
     Maps all intersections to geographic coordinates.
 
     Parameters:
-        intersections (list[str]): list of intersections.
-        lat_mapping (dict[str, int]): mapping of intersections to latitudes.
-        long_mapping (dict[str, int]): mapping of intersections to longitudes.
+        intersections (list[str]): List of intersections.
+        lat_mapping (dict[str, int]): Mapping of intersections to latitudes.
+        long_mapping (dict[str, int]): Mapping of intersections to longitudes.
 
 
     Returns:
-        latitude_array (list[float]): list of latitude's of intersections.
-		longitude_array (list[float]): list of longitude's of intersections.
+        list[float]: List of latitude's of intersections.
+		list[float]: List of longitude's of intersections.
     """
     latitude_array = []
     longitude_array = []
@@ -106,14 +118,14 @@ def map_all_intersections_to_coords(intersections, lat_mapping, long_mapping):
 	
 def create_intersection_coords_df(intersections):
 	"""
-	Create a DataFrame with latitude and longitude for each intersection.
+	Create a DataFrame with latitude and longitude for each intersection and return missing intersections.
 	
 	Parameter:
-		intersections (list[str]): intersection of streets.
+		intersections (list[str]): Intersections of streets.
 	
 	Returns:
-		common_intersections_coords_df: Dataframe with interesections, latitude and longitude.
-		unreturned_intersections: List of intersections that were not returned.
+		pd.DataFrame: Dataframe with interesections, latitude and longitude.
+		list[str]: List of intersections that were not found.
 	"""
 	common_intersections_coords_df = pd.DataFrame(intersections)
 
@@ -135,18 +147,19 @@ def create_intersection_coords_df(intersections):
 	    
 	common_intersections_coords_df['Latitude'] = lats_array
 	common_intersections_coords_df['Longitude'] = longs_array
+	
 	return common_intersections_coords_df, unreturned_intersections
 
 def _intersection_names_to_geo_coords(intersection):
 	"""
-	Extract latitude and longitude from intersections.
+	Extract latitude and longitude from intersections using geocoding API.
 	
 	Parameter:
-		intersection (str): intersection of streets.
+		intersection (str): Intersection of streets.
 	
 	Returns:
-		lat: Latitude of intersection.
-		long: Longitude of intersection.
+		float: Latitude of intersection.
+		float: Longitude of intersection.
 	"""
 	address = f'{intersection}, Berkeley, CA, USA'
 	# Call google geocoding API
@@ -167,11 +180,11 @@ def _extract_lat_long_from_response(response):
 	Helper functtion to extract latitude and longitude from geocode response.
 	
 	Parameter:
-		intersection_names (str): street intersection names.
+		response (str): Geocode response from google geocoding API.
 		
 	Returns:
-		lat: Latitude of Intersection.
-		long: Longitude of Intersection.
+		float: Latitude of Intersection.
+		float: Longitude of Intersection.
 	"""
 	# Extract json
 	response_json = response.json()
