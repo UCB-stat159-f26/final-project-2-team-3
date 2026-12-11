@@ -31,3 +31,5 @@ project:
 site:
   template: book-theme
   title: "Berkeley Police Data Analysis"
+  options:
+    logo_text: "STAT 159 Team 3"
