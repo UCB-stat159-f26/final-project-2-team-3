@@ -2,10 +2,12 @@
 version: 1
 
 project:
-  title: "Berkeley Police Data Analysis"
+  title: "Project Overview"
   description: "STAT 159 Final Project — Team 3"
   toc:
-    # The first entry is the main report/landing page.
+    - file: README.md
+      title: Project Overview
+
     - file: main_narrative.ipynb
       title: Main Narrative
 
@@ -23,9 +25,6 @@ project:
 
     - file: team_contributions_reflections.ipynb
       title: Team Contributions and Reflections
-
-    - file: README.md
-      title: Reproducibility and Setup
 
 site:
   template: book-theme
