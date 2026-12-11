@@ -1,0 +1,822 @@
+{
+  "type": "FeatureCollection",
+  "name": "berkeley_areas",
+  "description": "17 approximate contiguous custom Berkeley analysis zones. The provided coordinate sample contains a Berkeley-range cluster and additional latitude/longitude values far outside Berkeley. The polygons cover the Berkeley study-area extent; non-Berkeley coordinates are intentionally excluded rather than being incorrectly assigned to Berkeley neighborhoods. These are not official neighborhood boundaries.",
+  "coverage_extent_wgs84": {
+    "west": -122.32916191,
+    "south": 37.845969,
+    "east": -122.23345147,
+    "north": 37.90666427
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 1,
+        "name": "Berkeley Hills / Cragmont",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8985,
+        "seed_longitude": -122.2535
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.24321875000001,
+              37.88453125
+            ],
+            [
+              -122.25041666666667,
+              37.88555952380952
+            ],
+            [
+              -122.26212905236908,
+              37.88974251870324
+            ],
+            [
+              -122.26446272727273,
+              37.89288090909091
+            ],
+            [
+              -122.26626055678275,
+              37.90666426866777
+            ],
+            [
+              -122.23345146740066,
+              37.90666426866777
+            ],
+            [
+              -122.23345146740066,
+              37.88673676542567
+            ],
+            [
+              -122.24321875000001,
+              37.88453125
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 2,
+        "name": "Thousand Oaks / Northbrae",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8955,
+        "seed_longitude": -122.2765
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.26446272727273,
+              37.89288090909091
+            ],
+            [
+              -122.28151282940361,
+              37.88769174757281
+            ],
+            [
+              -122.28896631983376,
+              37.90666426866777
+            ],
+            [
+              -122.26626055678275,
+              37.90666426866777
+            ],
+            [
+              -122.26446272727273,
+              37.89288090909091
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 3,
+        "name": "Westbrae",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.89,
+        "seed_longitude": -122.2905
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.28151282940361,
+              37.88769174757281
+            ],
+            [
+              -122.2843801369863,
+              37.8793287671233
+            ],
+            [
+              -122.28670329670331,
+              37.877263736263735
+            ],
+            [
+              -122.28673144104805,
+              37.87725545851528
+            ],
+            [
+              -122.2884697309417,
+              37.87847869955156
+            ],
+            [
+              -122.30784730970909,
+              37.90666426866777
+            ],
+            [
+              -122.28896631983376,
+              37.90666426866777
+            ],
+            [
+              -122.28151282940361,
+              37.88769174757281
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 4,
+        "name": "Gilman / Northwest Berkeley",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8845,
+        "seed_longitude": -122.2985
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.2884697309417,
+              37.87847869955156
+            ],
+            [
+              -122.31581179775283,
+              37.88360533707867
+            ],
+            [
+              -122.32916191279645,
+              37.89435959641936
+            ],
+            [
+              -122.32916191279645,
+              37.90666426866777
+            ],
+            [
+              -122.30784730970909,
+              37.90666426866777
+            ],
+            [
+              -122.2884697309417,
+              37.87847869955156
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 5,
+        "name": "North Berkeley / North Shattuck",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.884,
+        "seed_longitude": -122.273
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.28151282940361,
+              37.88769174757281
+            ],
+            [
+              -122.26446272727273,
+              37.89288090909091
+            ],
+            [
+              -122.26212905236908,
+              37.88974251870324
+            ],
+            [
+              -122.26882317073171,
+              37.87738414634146
+            ],
+            [
+              -122.2843801369863,
+              37.8793287671233
+            ],
+            [
+              -122.28151282940361,
+              37.88769174757281
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 6,
+        "name": "Northside",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8775,
+        "seed_longitude": -122.261
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.25041666666667,
+              37.88555952380952
+            ],
+            [
+              -122.26393965517242,
+              37.87010467980296
+            ],
+            [
+              -122.26577724968314,
+              37.869907794676806
+            ],
+            [
+              -122.26882317073171,
+              37.87738414634146
+            ],
+            [
+              -122.26212905236908,
+              37.88974251870324
+            ],
+            [
+              -122.25041666666667,
+              37.88555952380952
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 7,
+        "name": "4th Street District",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8765,
+        "seed_longitude": -122.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.31581179775283,
+              37.88360533707867
+            ],
+            [
+              -122.2884697309417,
+              37.87847869955156
+            ],
+            [
+              -122.28673144104805,
+              37.87725545851528
+            ],
+            [
+              -122.29462198795181,
+              37.866077183734944
+            ],
+            [
+              -122.30148831775702,
+              37.864984813084114
+            ],
+            [
+              -122.31581179775283,
+              37.88360533707867
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 8,
+        "name": "Berkeley Marina",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8665,
+        "seed_longitude": -122.313
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.31581179775283,
+              37.88360533707867
+            ],
+            [
+              -122.30148831775702,
+              37.864984813084114
+            ],
+            [
+              -122.31531800163744,
+              37.84596899774855
+            ],
+            [
+              -122.32916191279645,
+              37.84596899774855
+            ],
+            [
+              -122.32916191279645,
+              37.89435959641936
+            ],
+            [
+              -122.31581179775283,
+              37.88360533707867
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 9,
+        "name": "Downtown Berkeley",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.872,
+        "seed_longitude": -122.2745
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.2843801369863,
+              37.8793287671233
+            ],
+            [
+              -122.26882317073171,
+              37.87738414634146
+            ],
+            [
+              -122.26577724968314,
+              37.869907794676806
+            ],
+            [
+              -122.26998688811189,
+              37.86247902097902
+            ],
+            [
+              -122.2738418196995,
+              37.86268739565943
+            ],
+            [
+              -122.28670329670331,
+              37.877263736263735
+            ],
+            [
+              -122.2843801369863,
+              37.8793287671233
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 10,
+        "name": "Central Berkeley / Poets Corner",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8645,
+        "seed_longitude": -122.283
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.28673144104805,
+              37.87725545851528
+            ],
+            [
+              -122.28670329670331,
+              37.877263736263735
+            ],
+            [
+              -122.2738418196995,
+              37.86268739565943
+            ],
+            [
+              -122.28598042505593,
+              37.854411073825496
+            ],
+            [
+              -122.29462198795181,
+              37.866077183734944
+            ],
+            [
+              -122.28673144104805,
+              37.87725545851528
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 11,
+        "name": "UC Berkeley Campus",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.874,
+        "seed_longitude": -122.257
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.26393965517242,
+              37.87010467980296
+            ],
+            [
+              -122.25041666666667,
+              37.88555952380952
+            ],
+            [
+              -122.24321875000001,
+              37.88453125
+            ],
+            [
+              -122.25366403162056,
+              37.8676581027668
+            ],
+            [
+              -122.26393965517242,
+              37.87010467980296
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 12,
+        "name": "Southside / Telegraph",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8635,
+        "seed_longitude": -122.2595
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.26577724968314,
+              37.869907794676806
+            ],
+            [
+              -122.26393965517242,
+              37.87010467980296
+            ],
+            [
+              -122.25366403162056,
+              37.8676581027668
+            ],
+            [
+              -122.25223899371069,
+              37.86302672955976
+            ],
+            [
+              -122.26697916666666,
+              37.85766666666665
+            ],
+            [
+              -122.26998688811189,
+              37.86247902097902
+            ],
+            [
+              -122.26577724968314,
+              37.869907794676806
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 13,
+        "name": "West / Southwest Berkeley",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8545,
+        "seed_longitude": -122.2965
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.30148831775702,
+              37.864984813084114
+            ],
+            [
+              -122.29462198795181,
+              37.866077183734944
+            ],
+            [
+              -122.28598042505593,
+              37.854411073825496
+            ],
+            [
+              -122.28638242867864,
+              37.84596899774855
+            ],
+            [
+              -122.31531800163744,
+              37.84596899774855
+            ],
+            [
+              -122.30148831775702,
+              37.864984813084114
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 14,
+        "name": "South Berkeley / Lorin / Le Conte",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8535,
+        "seed_longitude": -122.2755
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.28598042505593,
+              37.854411073825496
+            ],
+            [
+              -122.2738418196995,
+              37.86268739565943
+            ],
+            [
+              -122.26998688811189,
+              37.86247902097902
+            ],
+            [
+              -122.26697916666666,
+              37.85766666666665
+            ],
+            [
+              -122.26405474943712,
+              37.84596899774855
+            ],
+            [
+              -122.28638242867864,
+              37.84596899774855
+            ],
+            [
+              -122.28598042505593,
+              37.854411073825496
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 15,
+        "name": "Elmwood",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.858,
+        "seed_longitude": -122.2575
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.25223899371069,
+              37.86302672955976
+            ],
+            [
+              -122.2500158227848,
+              37.86045253164557
+            ],
+            [
+              -122.25484366741715,
+              37.84596899774855
+            ],
+            [
+              -122.26405474943712,
+              37.84596899774855
+            ],
+            [
+              -122.26697916666666,
+              37.85766666666665
+            ],
+            [
+              -122.25223899371069,
+              37.86302672955976
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 16,
+        "name": "Claremont",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.854,
+        "seed_longitude": -122.2455
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.2500158227848,
+              37.86045253164557
+            ],
+            [
+              -122.23345146740066,
+              37.86167952093329
+            ],
+            [
+              -122.23345146740066,
+              37.84596899774855
+            ],
+            [
+              -122.25484366741715,
+              37.84596899774855
+            ],
+            [
+              -122.2500158227848,
+              37.86045253164557
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "area_id": 17,
+        "name": "Panoramic Hill",
+        "boundary_type": "approximate_voronoi_partition",
+        "boundary_note": "Approximate custom Voronoi zone. All 17 zones partition the stated Berkeley study-area envelope; they are not official neighborhood boundaries.",
+        "seed_latitude": 37.8675,
+        "seed_longitude": -122.2465
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.2500158227848,
+              37.86045253164557
+            ],
+            [
+              -122.25223899371069,
+              37.86302672955976
+            ],
+            [
+              -122.25366403162056,
+              37.8676581027668
+            ],
+            [
+              -122.24321875000001,
+              37.88453125
+            ],
+            [
+              -122.23345146740066,
+              37.88673676542567
+            ],
+            [
+              -122.23345146740066,
+              37.86167952093329
+            ],
+            [
+              -122.2500158227848,
+              37.86045253164557
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "coordinate_sample_notes": {
+    "source": "User-provided screenshot showing np.unique() results for pedestrian and bicycle latitude/longitude arrays.",
+    "important_limitation": "Latitude and longitude values were displayed as separate unique arrays. Their original row-wise coordinate pairs cannot be reconstructed from these arrays alone.",
+    "berkeley_range_in_this_geojson": {
+      "latitude_min": 37.845969,
+      "latitude_max": 37.90666427,
+      "longitude_min": -122.32916191,
+      "longitude_max": -122.23345147
+    },
+    "pedestrian": {
+      "latitude_values_within_berkeley_extent": [
+        37.8625029,
+        37.8675277,
+        37.8725282,
+        37.8771891
+      ],
+      "latitude_values_outside_berkeley_extent": [
+        29.1966447,
+        39.270789,
+        39.7951001,
+        42.0418884,
+        42.3580066,
+        47.2481614,
+        51.3604434,
+        51.5285263
+      ],
+      "longitude_values_within_berkeley_extent": [
+        -122.294832,
+        -122.279293,
+        -122.267278,
+        -122.261284
+      ],
+      "longitude_values_outside_berkeley_extent": [
+        -122.450853,
+        -104.800396,
+        -87.2705363,
+        -83.3693262,
+        -81.5124211,
+        -8.10291704,
+        -2.89514,
+        -1.17477
+      ]
+    },
+    "bicycle": {
+      "latitude_values_within_berkeley_extent": [
+        37.8625029,
+        37.8635735,
+        37.8715857,
+        37.8725282,
+        37.8771891
+      ],
+      "latitude_values_outside_berkeley_extent": [
+        36.2872459,
+        40.4400358,
+        42.0418884,
+        51.3604434,
+        51.5152526
+      ],
+      "longitude_values_within_berkeley_extent": [
+        -122.294832,
+        -122.2792929,
+        -122.2707321,
+        -122.2705087,
+        -122.2672767
+      ],
+      "longitude_values_outside_berkeley_extent": [
+        -97.2918952,
+        -88.2705363,
+        -79.9964341,
+        -0.289514,
+        -0.142023
+      ]
+    },
+    "assignment_behavior": "Coordinates outside the Berkeley study-area coverage extent are intentionally not assigned to a Berkeley area and should return None."
+  }
+}
