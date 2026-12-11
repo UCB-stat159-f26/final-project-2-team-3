@@ -1,4 +1,4 @@
-from src.police_activity_weekday_and_weekends_utils import weekday_or_weekend()
+from src.police_activity_weekday_and_weekends_utils import weekday_or_weekend
 
 def test_weekday_or_weekend_returns_correct_value():
 	weekday_str = '2026-12-11'
