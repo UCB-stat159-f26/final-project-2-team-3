@@ -47,6 +47,7 @@ final-project-2-team-3/
 │   └── workflows/
 │       └── deploy.yml               # GitHub Pages deployment workflow
 │
+├── LICENSE                         # Project licensing information
 └── instructions.md                  # Course project requirements
 ```
 
@@ -72,3 +73,13 @@ python -m pytest -q
 ```
 
 If the environment already exists, run `conda env update -f environment.yml` to update it. To reproduce an analysis, start JupyterLab with `jupyter lab` from the repository root and run the corresponding notebook from top to bottom.
+
+## License
+
+This project follows the principles of reproducible research.
+
+Original project code is licensed under the BSD 3-Clause License, while original written research materials and figures are licensed under Creative Commons Attribution 4.0 (CC BY 4.0).
+
+The Berkeley Police Department datasets and third-party materials retain their original licensing and usage conditions.
+
+See the [LICENSE](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/LICENSE) file for details.
