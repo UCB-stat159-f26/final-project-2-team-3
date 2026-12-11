@@ -42,12 +42,24 @@ final-project-2-team-3/
 │
 ├── myst.yml                         # MyST website configuration
 ├── environment.yml                  # Conda environment and dependencies
+├── Makefile                         # Environment setup and notebook execution
 ├── .github/
 │   └── workflows/
 │       └── deploy.yml               # GitHub Pages deployment workflow
 │
 └── instructions.md                  # Course project requirements
 ```
+
+## Reproduce the analysis
+
+With GNU Make and Conda available, run these commands from the repository root:
+
+```sh
+make env
+make all
+```
+
+`make env` creates or updates the `stat159-final` environment from `environment.yml`. `make all` runs every notebook in that environment, with the main report last. The analyses regenerate their tables and figures, and the executed notebooks are saved to `_build/executed/`.
 
 ## Testing
 
