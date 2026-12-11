@@ -11,16 +11,16 @@ This STAT 159 team project uses public Berkeley Police Department (BPD) records 
 
 ## Datasets
 
-The analyses use five CSVs from the Berkeley Police Transparency Hub. The snapshots used for the analyses are in `data/raw/`.
+The City of Berkeley Police Department (BPD) publishes all six source datasets through the [Berkeley Police Transparency Hub](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/search). Five support the analyses, and the original arrest log is included for comparison in the exploratory data analysis. The official CSV downloads can change over time. Use the repository snapshots in `data/raw/` to reproduce the published results.
 
 | Dataset | Description | Links |
 | --- | --- | --- |
-| Calls for service | Logged incidents with call type, creation time, source, and disposition. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/cfs-stats) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/calls_for_service.csv) |
-| Traffic collisions | Reported collisions with local date and time, location, involved parties, and injury severity. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/traffic-safety) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/collisions.csv) |
-| Police stops | Stop records with location, time, reason, and recorded stop outcomes. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/stop-data) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/stops.csv) |
-| Use of force | Reported force records with incident identifiers, dates, locations, and force types. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/use-of-force) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/use_of_force.csv) |
-| Police cases | Case numbers, occurrence times, incident types, statutes, and ZIP codes. A case may have several statute rows. The file is named `arrests.csv` and has no arrest outcome field. | [BPD source](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/pages/crimes) · [Repository CSV](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/arrests.csv) |
-
+| Calls for service | Logged incidents with call type, creation time, source, and disposition. | [BPD CSV download](https://hub.arcgis.com/api/download/v1/items/3be134af40954e19a3d308779a65f175/csv?layers=0) · [Repository snapshot](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/calls_for_service.csv) |
+| Traffic collisions | Reported collisions with local date and time, location, involved parties, and injury severity. | [BPD CSV download](https://hub.arcgis.com/api/download/v1/items/fcb1720b81844fed9d2212ffe2f35c74/csv?layers=0) · [Repository snapshot](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/collisions.csv) |
+| Police stops | Stop records with location, time, reason, and recorded stop outcomes. | [BPD CSV download](https://www.arcgis.com/sharing/rest/content/items/078f7d987228453ca30cf7a99311d8de/data) · [Repository snapshot](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/stops.csv) |
+| Use of force | Reported force records with incident identifiers, dates, locations, and force types. | [BPD CSV download](https://www.arcgis.com/sharing/rest/content/items/589c81d7e33f49748525c9c9df751ab7/data) · [Repository snapshot](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/use_of_force.csv) |
+| Police cases | Case numbers, occurrence times, incident types, statutes, and ZIP codes. A case may have several statute rows. The file is named `arrests.csv` and has no arrest outcome field. | [BPD CSV download](https://hub.arcgis.com/api/download/v1/items/4f77ec668f354c24aeabc101cfc23e35/csv?layers=0) · [Repository snapshot](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/arrests.csv) |
+| Original arrest log | Arrest records used in the EDA to assess historical coverage and case-ID overlap. | [BPD CSV download](https://hub.arcgis.com/api/download/v1/items/1c7ee9682ff84bf08bc833e43ab6286b/csv?layers=0) · [Repository snapshot](https://github.com/UCB-stat159-f26/final-project-2-team-3/blob/main/data/raw/arrests_log_original.csv) |
 
 ## Repository Structure
 
