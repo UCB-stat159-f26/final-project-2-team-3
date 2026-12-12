@@ -597,6 +597,12 @@ Keep your existing bar chart, but use both visualizations for different purposes
 
 The scatterplot is the better visualization if your research question is whether Berkeley police stops reflect the geographic distribution of bicycle and pedestrian collisions.
 
+MODEL: CHATGPT-5.6 Luna
+
+PROMPT (provided conflicting main notebooks): merge the notebooks
+
+RESPONSE: Provided current main notebook
+
 Daniel Lin
 ----------
 
@@ -604,7 +610,9 @@ Tool: ChatGPT (OpenAI Codex)
 Model: GPT-6
 
 I used ChatGPT to check what the BPD data could support. I chose the
-questions decided what to report based on its responses.
+questions and decided what to report. I also used it to edit both my written
+explanations and reflections for grammar and clarity. I double-checked its outputs
+against the source data and notebook results before using them.
 
 Main uses:
   - Check date coverage and matching IDs before choosing a question.
@@ -665,5 +673,14 @@ I asked ChatGPT for command-line guidance on renaming and moving files, organizi
 
 6. Review and responsibility
 ChatGPT provided examples, draft code, explanations, and writing suggestions, but I did not treat its responses as automatically correct. I checked code execution, tests, figures, data counts, and reported results, and I changed or removed suggestions that did not work or fit the project. I am responsible for the content of my submitted contributions, including the final analysis, interpretations, and written explanations.
+
+AI Use Statement - Oscar Cheng
+
+Tool: ChatGPT (OpenAI)
+Model: GPT-6.2
+
+I developed my own research questions and used ChatGPT as a supporting tool throughout the project. I used it to proofread my written explanations, clarify Python concepts, assist with coding and debugging, and troubleshoot Git issues.
+
+ChatGPT also helped me improve the presentation of my findings and organize my notebooks according to the shared project structure. I reviewed the code, verified the results, and ran the unit tests before integrating my work into the group's repository.
 
 -----
