@@ -1,0 +1,33 @@
+# MyST website configuration — STAT 159 Team 3
+version: 1
+
+project:
+  title: "Project Overview"
+  description: "STAT 159 Final Project — Team 3"
+  toc:
+    - file: README.md
+      title: Project Overview
+
+    - file: main.ipynb
+      title: Main Narrative
+
+    - file: notebooks/eda.ipynb
+      title: Exploratory Data Analysis
+
+    - title: Research Notebooks
+      children:
+        - file: notebooks/combined/traffic_safety.ipynb
+          title: Traffic Safety
+        - file: notebooks/combined/calls_and_police_activity.ipynb
+          title: Calls for Service and Police Activity
+        - file: notebooks/combined/police_case_patterns.ipynb
+          title: Police Case Patterns
+
+    - file: team_contributions_reflections.ipynb
+      title: Team Contributions and Reflections
+
+site:
+  template: book-theme
+  title: "Berkeley Police Data Analysis"
+  options:
+    logo_text: "STAT 159 Team 3"

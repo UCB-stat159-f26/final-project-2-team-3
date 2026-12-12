@@ -1,0 +1,101 @@
+Berkeley Police Data Analysis — STAT 159 Final Project, Team 3
+LICENSE AND ATTRIBUTION
+
+Copyright (c) 2026 STAT 159 Team 3 contributors, except where otherwise noted.
+
+This research repository contains different kinds of work. The following
+licenses apply only to material that the Team 3 contributors own or have the
+authority to license. Third-party datasets, software, and other materials
+retain their original terms.
+
+1. ORIGINAL SOFTWARE — BSD 3-CLAUSE LICENSE
+
+The BSD 3-Clause License applies to original code written for this project,
+including Python scripts in src/ and tests/, original executable notebook
+cells, build scripts, and other original software components.
+
+BSD 3-Clause License
+
+Copyright (c) 2026, STAT 159 Team 3 contributors
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+Canonical license: https://opensource.org/license/bsd-3-clause
+SPDX identifier: BSD-3-Clause
+
+2. ORIGINAL WRITING, DOCUMENTATION, AND VISUALIZATIONS — CC BY 4.0
+
+The Creative Commons Attribution 4.0 International License (CC BY 4.0)
+applies to original prose, explanations, research discussion, documentation,
+and original contributions to figures and other media created by Team 3.
+This includes original narrative portions of notebooks, the README,
+and the main report, to the extent these are team-owned works.
+
+You may share and adapt this original material, including for commercial
+purposes, provided you give appropriate attribution, provide a link to the
+license, and indicate if changes were made. This grant does not extend to
+third-party data or other third-party content incorporated into those works.
+
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+SPDX identifier: CC-BY-4.0
+
+Suggested attribution:
+"STAT 159 Team 3 contributors, Berkeley Police Data Analysis (2026),
+licensed under CC BY 4.0," with a link to the project repository and
+an indication of any changes.
+
+3. EXTERNAL DATA — NOT RELICENSED BY TEAM 3
+
+Original police datasets in data/raw/ come from the Berkeley Police
+Department / City of Berkeley Police Transparency Hub. The team's licenses
+above DO NOT grant rights to those datasets.
+
+Processed data, summary tables, and data-driven figures may incorporate
+or derive from those datasets. Any rights or usage restrictions associated
+with the source data continue to apply; Team 3 does not grant a separate
+CC0 dedication or unrestricted redistribution license for that material.
+
+Data source and use information:
+https://berkeleyca.gov/safety-health/police/data-crime-calls-service-stops-and-use-force
+https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/
+
+The City of Berkeley's published police-data disclaimer includes restrictions
+on commercial use and on attempts to derive specific addresses from mapped
+data. Users must review and follow the source provider's current terms and
+attribute the original data source. The City of Berkeley and Berkeley Police
+Department do not endorse this student project.
+
+4. THIRD-PARTY SOFTWARE AND OTHER MATERIALS
+
+Libraries, external code, fonts, images, and other materials not authored
+by Team 3 remain subject to their respective licenses and notices.
+The licenses in this file do not supersede those third-party terms.
+
+This separation of code, original writing/media, and outside datasets follows
+the reproducible-research licensing approach described by Victoria Stodden.
