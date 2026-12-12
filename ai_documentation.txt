@@ -534,7 +534,9 @@ Tool: ChatGPT (OpenAI Codex)
 Model: GPT-6
 
 I used ChatGPT to check what the BPD data could support. I chose the
-questions decided what to report based on its responses.
+questions and decided what to report. I also used it to edit both my written
+explanations and reflections for grammar and clarity. I double-checked its outputs
+against the source data and notebook results before using them.
 
 Main uses:
   - Check date coverage and matching IDs before choosing a question.
