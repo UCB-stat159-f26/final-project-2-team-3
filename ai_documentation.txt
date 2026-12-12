@@ -525,3 +525,41 @@ PROMPT: how to plot in seaborn a bar plot with two bars for every x in whcih the
 
 RESPONSE:
 how to plot in seaborn a bar plot with two bars for every x in whcih the dataframe has 3 columns two I want to be as y and one as x
+
+
+Daniel Lin
+----------
+
+Tool: ChatGPT (OpenAI Codex)
+Model: GPT-6
+
+I used ChatGPT to check what the BPD data could support. I chose the
+questions decided what to report based on its responses.
+
+Main uses:
+  - Check date coverage and matching IDs before choosing a question.
+  - Verify row counts, date ranges, and file hashes from full downloads.
+  - Keep explanations tentative and identify ways to test them.
+  - Debug notebook code and ask how to plot hourly patterns and
+    compare case-match shares across call types.
+
+Example Prompts and Outputs
+---------------------------
+
+Representative paraphrases.
+
+1. Arrest log
+   Prompt: Can the original log answer my arrest question?
+   Output: It matched only two calls in the study period, so I shifted
+   my question to which call types had a matching police case record.
+
+2. Data verification
+   Prompt: Download the full CSVs and check more than the headers.
+   Output: Four matched our snapshots exactly. The other two contained
+   newer records and retained every distinct ID from our snapshots.
+
+3. Traffic timing
+   Prompt: What might explain the 5-6 p.m. peak, and how could we test it?
+   Output: Work and school travel were possible explanations. A follow-up
+   could compare school days with breaks and use hourly traffic counts
+   to examine whether crashes per vehicle rise.
