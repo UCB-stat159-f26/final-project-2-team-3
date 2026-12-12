@@ -598,4 +598,13 @@ I asked ChatGPT for command-line guidance on renaming and moving files, organizi
 6. Review and responsibility
 ChatGPT provided examples, draft code, explanations, and writing suggestions, but I did not treat its responses as automatically correct. I checked code execution, tests, figures, data counts, and reported results, and I changed or removed suggestions that did not work or fit the project. I am responsible for the content of my submitted contributions, including the final analysis, interpretations, and written explanations.
 
+AI Use Statement - Oscar Cheng
+
+Tool: ChatGPT (OpenAI)
+Model: GPT-6.2
+
+I developed my own research questions and used ChatGPT as a supporting tool throughout the project. I used it to proofread my written explanations, clarify Python concepts, assist with coding and debugging, and troubleshoot Git issues.
+
+ChatGPT also helped me improve the presentation of my findings and organize my notebooks according to the shared project structure. I reviewed the code, verified the results, and ran the unit tests before integrating my work into the group's repository.
+
 -----
