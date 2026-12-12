@@ -563,3 +563,37 @@ Representative paraphrases.
    Output: Work and school travel were possible explanations. A follow-up
    could compare school days with breaks and use hourly traffic counts
    to examine whether crashes per vehicle rise.
+
+
+----- 
+
+AI Use Statement — Yukai Qiu
+
+Berkeley Police Data Analysis
+
+Purpose
+This document describes my individual use of ChatGPT while completing my contributions to the STAT 159 final project. It documents only the AI assistance I received, not the AI use of any other team member. I used ChatGPT for coding guidance, debugging, project organization, and editing written explanations. I reviewed and revised the suggestions as I worked on the project.
+
+1. Research questions and project planning
+I used ChatGPT to brainstorm research questions based on the Berkeley Police Transparency Hub datasets and to clarify the assignment's requirements. It helped me plan my two analyses: (1) traffic collisions versus traffic-related police stops and (2) calls for service versus use-of-force incidents. ChatGPT also suggested how to organize my notebooks, helper functions, tests, and output files. I chose and adjusted the final approach as the project developed.
+
+2. Data cleaning and analysis code
+I asked ChatGPT for Python examples and help writing Jupyter notebook code for my two research questions. For the traffic analysis, this included filtering to 2024–2025 before cleaning, selecting relevant police stops, checking missing values and duplicate identifiers, converting geographic coordinates, aggregating counts by approximate area, and calculating correlation. For the use-of-force analysis, this included cleaning and deduplicating incidents, standardizing street-block addresses, grouping records geographically, computing descriptive ratios, and comparing correlations with and without the highest-call block.
+
+ChatGPT also helped me move reusable operations from the notebooks into separate Python files, write function docstrings, and create unit tests. I ran and revised this code in JupyterHub, including fixing errors and adjusting file paths and imports.
+
+3. Figures, debugging, and results
+I used ChatGPT to improve my plots, including yearly bar charts, scatterplots, red lines of best fit, gridlines, labels, and a combined translucent hexagonal density plot. I explored interactive maps using Folium and Plotly, but encountered problems with notebook trust, standalone HTML output, and blocked map tiles. ChatGPT helped troubleshoot these issues, and I ultimately used a static Matplotlib geographic visualization for easier display in GitHub and the eventual website.
+
+I also asked ChatGPT to help explain correlation results, discuss the influence of high-activity areas, and identify limitations of the geographic comparisons. I checked numerical statements against my notebook outputs and revised wording so that the analysis described associations without claiming causation.
+
+4. Grammar correction and written explanations
+I used ChatGPT to proofread and improve grammar, sentence structure, clarity, and consistency in my written work. This included notebook introductions, methodology descriptions, figure explanations, findings, conclusions, limitations, my author-contributions section, and my personal reflection. I often asked for simpler English, smoother paragraphs, and consistent wording and length between my two research notebooks. I reviewed the revised text to make sure it accurately reflected my work and results.
+
+5. Git, reproducibility, and website setup
+I asked ChatGPT for command-line guidance on renaming and moving files, organizing my contributions into Git branches, making separate commits, pushing changes, resolving merge-related issues, and updating imports after file renames. I also used it for advice on the project's environment dependencies, reproducibility requirements, README documentation, licensing options, and MyST/Quarto website configuration and navigation. These were tasks I worked on or helped set up; this statement does not describe the work or AI usage of my teammates.
+
+6. Review and responsibility
+ChatGPT provided examples, draft code, explanations, and writing suggestions, but I did not treat its responses as automatically correct. I checked code execution, tests, figures, data counts, and reported results, and I changed or removed suggestions that did not work or fit the project. I am responsible for the content of my submitted contributions, including the final analysis, interpretations, and written explanations.
+
+-----
